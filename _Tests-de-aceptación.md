@@ -1,0 +1,8 @@
+1. En el cuadro de búsqueda de invoices se introduce un número de teléfono de un cliente y se recuperan las facturas asociadas a él correctamente.
+1. En el cuadro de búsqueda de invoices se introducen dos fechas y se recuperan
+la lista de todas las facturas de todos los clientes entre esas dos fechas
+1. En el cuadro de búsqueda de invoices se introduce el número de teléfono de un cliente y dos fechas y se muestra la lista de todas las facturas asociadas a ese cliente entre esas dos fechas.
+1. Si sobre la lista de facturas se pulsa sobre el botón de imprimir factura, se recupera el pdf de esa factura (se puede descargar) con base, tax, fecha e id.
+1. Si pulsamos en el botón de editar de la factura se abre un diálogo que pide confirmación para la emisión de una factura negativa, si se confirma, pregunta si es total o parcial, se puede elegir el valor negativo (base más impuesto) que nunca será superior al de la factura original positiva. La factura negativa puede ser parcial, la suma de las facturas parciales nunca será superior al de la factura original positiva. 
+1. Si se hace click sobre el botón "Factura negativa generada" se descarga un pdf, con la fecha actual y 
+el valor de factura que se ha establecido en el punto anterior..
