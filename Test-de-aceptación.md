@@ -1,6 +1,5 @@
-- Si en el cuadro de búsqueda de invoices se introduce un número de teléfono de un
-cliente, se recuperan las facturas asociadas a él correctamente
-- Si enn el cuadro de búsqueda de invoices se introducen dos fechas, se recuperan la lista de todas las facturas de todos los clientes entre esas dos fechas.
+- Si en el cuadro de búsqueda de invoices se introduce un número de teléfono de un cliente, se recupera la lista de facturas asociadas a él correctamente
+- Si en el cuadro de búsqueda de invoices se introducen dos fechas, se recupera la lista de todas las facturas de todos los clientes entre esas dos fechas.
 - Si en el cuadro de búsqueda de invoices se introduce el número de teléfono de un cliente y dos fechas, se muestra la lista de todas las facturas asociadas a ese cliente entre esas dos fechas.
 
 <img width="553" alt="esbozo-pantallas-pruebas_aceptacion1" src="https://user-images.githubusercontent.com/26636857/53583821-9ac68700-3b82-11e9-94b4-38c114f6fab6.png">
