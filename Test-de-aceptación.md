@@ -10,4 +10,5 @@ cliente y se recuperan las facturas asociadas a él correctamente
 1. Si pulsamos en el botón de editar de la factura se abre un diálogo que pide confirmación para la emisión de una factura negativa, si se confirma, pregunta si es total o parcial,se puede elegir el valor negativo (conjunto de base más impuesto), el cual nunca será superior al de la factura original positiva. Además, la suma de los valores absolutos de las facturas negativas parciales nunca será superior al de la factura original positiva.
 1. Si se hace click sobre el botón para descargar pdf de factura negativa, se descargará el pdf generado con la fecha de emisión actual, el valor negativo elegido y la identificación de cliente y de ticket.
 
+<img width="336" alt="esbozo-pantallas-pruebas_aceptacion2" src="https://user-images.githubusercontent.com/26636857/53583826-9c904a80-3b82-11e9-9ce2-6460aef7d6d3.png">
 
